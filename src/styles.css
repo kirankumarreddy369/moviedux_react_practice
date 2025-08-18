@@ -19,7 +19,7 @@ body {
 
 /* Header Styles */
 .header {
-  margin-top: 50px;
+  margin-top: 30px;
 }
 
 .search-input {
@@ -154,8 +154,8 @@ body {
 }
 
 .logo {
-  width: 100%;
-  max-width: 920px;
+  width: 600px;
+  max-width: 720px;
   margin: 0 auto;
   display: block;
 }
